@@ -38,6 +38,21 @@ body.ml{font-family:"Noto Sans Malayalam",Manrope,sans-serif}body.ml .hero h1,bo
 .location .btn{flex:none}
 body.ml .brand-wheel h2,body.ml .brand-group h3,body.ml .location h2{font-family:"Noto Sans Malayalam",sans-serif;line-height:1.35;letter-spacing:0}
 @media(max-width:700px){.shop-banner{padding-top:16px}.shop-banner img{max-height:180px}.brand-chip{font-size:.72rem;padding:7px 10px}.brand-symbol{width:23px;height:23px}.location-inner{align-items:flex-start;flex-direction:column;padding:20px}.location .btn{width:100%}}
+@media(max-width:700px){
+.wrap{width:calc(100% - 32px);max-width:var(--max)}
+.hero-grid,.hero-copy,.about-grid>*,.all-bikes-inner>*,.contact-inner>*,.brand-wheel .wrap,.location-inner>*{min-width:0;max-width:100%}
+body.ml .hero h1{font-size:clamp(2.4rem,12vw,4rem);line-height:1.15}
+body.ml .section-head h2,body.ml .about-copy h2,body.ml .all-bikes h2,body.ml .brand-wheel h2{font-size:clamp(1.75rem,7.5vw,2.45rem);line-height:1.25}
+body.ml .contact h2{font-size:clamp(2rem,9vw,2.7rem);line-height:1.15}
+body.ml .location h2{font-size:clamp(1.35rem,6.5vw,1.8rem);line-height:1.3}
+body.ml .brand-group h3{font-size:1.1rem;line-height:1.4}
+.why-grid{grid-template-columns:1fr}
+.eyebrow{letter-spacing:.08em}
+.hero-stamp{max-width:calc(100% - 16px);font-size:.62rem}
+}
+@media(max-width:520px){.services-grid{grid-template-columns:1fr}.service{min-height:unset}.service p{max-width:none}}
+@media(max-width:390px){.brand{font-size:1.05rem}.brand small{letter-spacing:.14em}.nav{gap:8px}.lang{padding:9px 10px}.hero-grid{padding:48px 0 30px}.hero-art{height:220px}.orbit{width:205px;height:205px}.section{padding:56px 0}.all-bikes{padding:54px 0}.contact{padding:50px 0}.about-points{grid-template-columns:1fr}}
+@media(max-width:360px){.brand small{display:none}.brand{gap:8px}.brand-mark{width:36px;height:36px}}
 </style>
 </head>
 <body class="ml">
